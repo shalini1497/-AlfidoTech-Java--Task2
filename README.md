@@ -70,9 +70,7 @@ The application allows users to add student details, view all stored records, an
 
 
 ## GitHub Repository
-
-https://github.com/shalini1497/AlfidoTech-Java-Task-2
-
+https://github.com/shalini1497/-AlfidoTech-Java--Task2
 ## Conclusion
 
 This project demonstrates the practical application of Java fundamentals through a simple Student Management System. It provides hands-on experience with user input, arrays, loops, conditional statements, and menu-driven programming.
