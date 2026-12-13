@@ -24,12 +24,20 @@ The Student Management System is a simple console-based Java application develop
 
 ## Java Concepts Used
 
-- **Scanner:** Accepts user input.
-- **Arrays:** Stores student roll numbers, names, departments, and marks.
-- **Switch Statement:** Handles menu selections.
-- **If-Else Statements:** Checks student records and validates menu choices.
-- **For Loop:** Displays and searches student records.
-- **Do-While Loop:** Repeats the menu until the user exits.
+
+Scanner Class: Used to get student details and menu choices from the user.
+
+Arrays: Used to store roll numbers, names, departments, and marks.
+
+Loops: The do-while loop displays the menu repeatedly, while the for loop displays and searches student records.
+
+Conditional Statements: If-else statements are used to check student records and validate choices.
+
+Switch Statement: Used to perform different operations based on the user's menu choice.
+
+String Comparison: Used to compare student details during the search operation.
+
+Operators: Relational and arithmetic operators are used for comparisons and checking conditions.
 
 ## How to Run
 
